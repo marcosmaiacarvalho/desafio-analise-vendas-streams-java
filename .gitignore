@@ -1,0 +1,11 @@
+# Pasta de saída dos arquivos compilados do Eclipse
+/bin/
+
+# Arquivos de logs e dados de entrada
+*.log
+*.csv
+
+# Arquivos de configuração específicos do Eclipse
+.project
+.classpath
+.settings/
